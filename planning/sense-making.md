@@ -1,28 +1,46 @@
-You are a research assistant doing environmental scanning (sense making) for this study.
+# Sense Making
 
-Read the latest business-logic file.
+TITLE: Development of an Android and Web Multi-Center Barangay Health Services Management Platform using Kotlin, Web Technologies, and Supabase for Barangay Residents and Authorized Barangay Health Personnel
+TEAM: Oliva
+PERIOD: 2627S1 (2026-08-10 to 2026-12-21)
 
-SOURCES
-- Verify each cited work against the publisher's page or a database and correct authors, year, title, venue, volume, issue, pages and DOI/URL. Find missing reference entries. Use "n.d." if no date exists. Drop any finding whose source you cannot verify.
-- Search the internet for credible, citable sources (peer-reviewed journals, government or intergovernmental reports, books) on the study's focal issue until every factor has at least 3.
-- Never invent a source or finding. Never pad with weak sources to meet the minimum.
+## Key Findings
 
-FACTORS (use exactly one per key finding, spelled exactly as listed): Social, Technological, Economic, Environmental, Political, Legal, Ethical
-
-CRITERIA (whole number 1 to 5, scored independently, no total):
-- Impact: Could the key finding highly disrupt or reshape the proposed solution?
-- Relevance: How likely is the key finding directly tied to the proposed solution?
-- Uncertainty: Is there a high negative confidence on the direction of the key finding?
-- Urgency: Does delayed response poses significant risks?
-
-RULES
-1. Give at least 2 key findings for each of the 7 factors (14 or more in total). A factor may have more.
-2. Key Finding: a concise paraphrase of what the source says, one sentence of at most 256 characters, in your own words. No quotes, no opinion, no study plans or methods.
-3. APA Reference: the full APA 7th edition reference-list entry for the source of that finding, at most 256 characters.
-4. Wrap Key Finding and APA Reference in double quotes, and double any quote inside them ("").
-5. Output only the CSV in a single code block, header first. Nothing before or after it.
-
-OUTPUT (CSV)
-Factor,Key Finding,APA Reference,Impact,Relevance,Uncertainty,Urgency
-
-Save file in `*-specs/planning/sense-making.csv`
+```csv
+Factor,Key Finding,APA Reference,Relevance,Impact,Uncertainty,Urgency
+Social,"Access to needed services remains unequal along economic, educational and geographic lines, so a mobile service cannot assume equal access.","World Health Organization. (2026, December 8). Universal health coverage (UHC). https://www.who.int/news-room/fact-sheets/detail/universal-health-coverage-(uhc)",5,5,2,5
+Social,"mHealth project success is associated with local adaptation, user acceptance, low cost, stakeholder collaboration and government involvement.","Aranda-Jan, C. B., Mohutsiwa-Dibe, N., & Loukanova, S. (2014). Systematic review on what works, what does not work and why of implementation of mobile health (mHealth) projects in Africa. BMC Public Health, 14, 188. https://doi.org/10.1186/1471-2458-14-188",5,4,3,4
+Social,"WHO's global digital-health strategy aims to promote healthy lives and wellbeing for everyone, everywhere and at all ages.","World Health Organization. (2021). Global strategy on digital health 2020-2025. https://www.who.int/publications/i/item/9789240020924",5,4,2,4
+Social,"ITU reports that internet use is growing but the urban-rural divide has made little progress, leaving rural users at risk of exclusion.","International Telecommunication Union. (2024). Measuring digital development: Facts and Figures 2024. https://www.itu.int/itu-d/reports/statistics/facts-figures-2024/",5,4,2,5
+Social,"The Universal Health Care Act calls for people-oriented services that recognize differences in culture, values and beliefs.","Republic Act No. 11223, Universal Health Care Act (2019). https://lawphil.net/statutes/repacts/ra2019/ra_11223_2019.html",5,4,2,4
+Technological,"ITU reports that internet use continued to grow in 2024, but universal access remained elusive, particularly in low-income regions.","International Telecommunication Union. (2024). Measuring digital development: Facts and Figures 2024. https://www.itu.int/itu-d/reports/statistics/facts-figures-2024/",5,4,2,5
+Technological,"In 2023, 39% of the global population lived within mobile-broadband coverage but did not use mobile internet, while 4% lacked coverage.","GSMA. (2024). The state of mobile internet connectivity 2024. https://www.gsma.com/somic/the-state-of-mobile-internet-connectivity-2024/",5,5,3,5
+Technological,"Digital-health initiatives need a robust strategy that integrates financial, organizational, human and technological resources.","World Health Organization. (2021). Global strategy on digital health 2020-2025. https://www.who.int/publications/i/item/9789240020924",5,5,2,4
+Technological,"WHO recommends costed, needs-based digital-health plans aligned with national digital architecture and interoperable systems.","World Health Organization. (2020). Digital Implementation Investment Guide (DIIG): Integrating digital interventions into health programmes. https://www.who.int/publications/i/item/9789240010567",5,5,2,4
+Technological,"WHO cautions that digital interventions cannot substitute for functioning health systems, limiting what software alone can solve.","World Health Organization. (2019). Recommendations on digital interventions for health system strengthening. https://www.who.int/publications/i/item/9789241550505",5,4,2,5
+Economic,"In 2022, 2.1 billion people experienced financial hardship from health costs, including 1.6 billion pushed into or deeper into poverty.","World Health Organization. (2026, December 8). Universal health coverage (UHC). https://www.who.int/news-room/fact-sheets/detail/universal-health-coverage-(uhc)",5,5,2,5
+Economic,"Digital technologies' development benefits have been uneven; internet access and institutional and skills complements shape economic returns.","World Bank. (2016). World development report 2016: Digital dividends. https://www.worldbank.org/en/publication/wdr2016",4,4,3,4
+Economic,"Health spending appears to have peaked after the pandemic and is at or below its long-term rising trend in most income groups.","World Health Organization. (2024). Global spending on health: Emerging from the pandemic. https://www.who.int/publications/i/item/9789240104495",4,4,3,4
+Economic,"A costed, needs-based digital-health plan can align investment with program priorities instead of encouraging unfocused technology spending.","World Health Organization. (2020). Digital Implementation Investment Guide (DIIG): Integrating digital interventions into health programmes. https://www.who.int/publications/i/item/9789240010567",5,4,3,4
+Economic,"Health-system improvement depends on quality and accountability, not technology adoption alone.","Kruk, M. E., et al. (2018). High-quality health systems in the Sustainable Development Goals era: Time for a revolution. The Lancet Global Health, 6(11), e1196-e1252. https://doi.org/10.1016/S2214-109X(18)30386-3",5,4,2,4
+Environmental,"Climate-related heatwaves, floods and storms threaten health and can disrupt services, especially where infrastructure is weak.","World Health Organization. (2023, October 12). Climate change. https://www.who.int/news-room/fact-sheets/detail/climate-change-and-health",5,5,2,5
+Environmental,"The IPCC frames climate-resilient development as combining adaptation with greenhouse-gas reductions across climate, ecological and social systems.","Intergovernmental Panel on Climate Change. (2022). Climate change 2022: Impacts, adaptation and vulnerability. Cambridge University Press. https://doi.org/10.1017/9781009325844",5,4,2,5
+Environmental,"WHO estimates climate change could cause about 250,000 additional deaths each year from 2030 to 2050 from undernutrition, malaria, diarrhoea and heat stress.","World Health Organization. (2023, October 12). Climate change. https://www.who.int/news-room/fact-sheets/detail/climate-change-and-health",4,4,3,4
+Environmental,"WHO's climate-resilient health-system framework identifies ten components for anticipating, preventing, preparing for and managing climate-related health risks.","World Health Organization. (2015). Operational framework for building climate resilient health systems. https://www.who.int/publications/i/item/9789241565073",5,4,2,4
+Environmental,"WHO reports that 3.6 billion people live in highly climate-susceptible areas and that recent extreme-weather death rates were much higher in vulnerable regions.","World Health Organization. (2023, October 12). Climate change. https://www.who.int/news-room/fact-sheets/detail/climate-change-and-health",4,4,2,4
+Political,"The Universal Health Care Act establishes a national policy for equitable access to quality and affordable health services.","Republic Act No. 11223, Universal Health Care Act (2019). https://lawphil.net/statutes/repacts/ra2019/ra_11223_2019.html",5,5,2,5
+Political,"The Local Government Code devolves authority and responsibilities to local governments, shaping local health-service operations.","Republic Act No. 7160, Local Government Code of 1991 (1991). https://lawphil.net/statutes/repacts/ra1991/ra_7160_1991.html",5,5,2,5
+Political,"The Universal Health Care Act calls for a whole-of-government and whole-of-society approach to health policy and programs.","Republic Act No. 11223, Universal Health Care Act (2019). https://lawphil.net/statutes/repacts/ra2019/ra_11223_2019.html",5,5,2,4
+Political,"The Universal Health Care Act seeks clear role delineation among agencies and stakeholders to improve health-system performance.","Republic Act No. 11223, Universal Health Care Act (2019). https://lawphil.net/statutes/repacts/ra2019/ra_11223_2019.html",5,5,2,4
+Political,"The Local Government Code allows local governments to group or coordinate services and resources that benefit them jointly.","Republic Act No. 7160, Local Government Code of 1991 (1991). https://lawphil.net/statutes/repacts/ra1991/ra_7160_1991.html",5,4,2,4
+Legal,"The Data Privacy Act requires lawful, secure and accountable processing of personal information, including sensitive health data.","Republic Act No. 10173, Data Privacy Act of 2012 (2012). https://privacy.gov.ph/data-privacy-act/",5,5,1,5
+Legal,"The Act's implementing rules set operational requirements for organizations processing personal information and handling data-subject rights.","National Privacy Commission. (2016). Implementing rules and regulations of the Data Privacy Act of 2012. https://privacy.gov.ph/implementing-rules-regulations-data-privacy-act-2012/",5,5,2,5
+Legal,"The Ease of Doing Business Act covers local governments and requires efficient turnaround in government-service delivery.","Republic Act No. 11032, Ease of Doing Business and Efficient Government Service Delivery Act of 2018 (2018). https://lawphil.net/statutes/repacts/ra2018/ra_11032_2018.html",4,4,2,4
+Legal,"The Cybercrime Prevention Act protects computer-system data confidentiality, integrity and availability and criminalizes unauthorized access.","Republic Act No. 10175, Cybercrime Prevention Act of 2012 (2012). https://lawphil.net/statutes/repacts/ra2012/ra_10175_2012.html",5,5,2,5
+Legal,"The Data Privacy Act requires reasonable organizational, physical and technical safeguards and accountability for personal-data transfers.","Republic Act No. 10173, Data Privacy Act of 2012 (2012). https://privacy.gov.ph/data-privacy-act/",5,5,2,5
+Ethical,"Health-data consent must be freely given, specific and informed when consent is the basis for processing personal information.","Republic Act No. 10173, Data Privacy Act of 2012 (2012). https://privacy.gov.ph/data-privacy-act/",5,5,2,5
+Ethical,"Any future health-AI feature should put ethics and human rights at the center of design and use and keep stakeholders accountable.","World Health Organization. (2021). Ethics and governance of artificial intelligence for health. https://www.who.int/publications/i/item/9789240029200",2,3,3,2
+Ethical,"Health-related research involving residents should use independent ethics review, voluntary informed consent and privacy protections.","Council for International Organizations of Medical Sciences. (2016). International ethical guidelines for health-related research involving humans (4th ed.). https://doi.org/10.56759/rgxl7405",4,4,2,4
+Ethical,"Digital-health interventions should be assessed for benefits, harms, acceptability and equity, not judged by technical novelty alone.","World Health Organization. (2019). Recommendations on digital interventions for health system strengthening. https://www.who.int/publications/i/item/9789241550505",5,4,3,4
+Ethical,"Research participation should be selected fairly so that vulnerable groups are not disproportionately burdened or excluded from potential benefits.","Council for International Organizations of Medical Sciences. (2016). International ethical guidelines for health-related research involving humans (4th ed.). https://doi.org/10.56759/rgxl7405",4,4,3,3
+```
