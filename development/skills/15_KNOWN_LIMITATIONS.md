@@ -7,7 +7,7 @@
 ## Ranked gaps
 
 1. **Critical - no implementation exists:** API, web, Android, and database behavior cannot be verified.
-2. **Critical - placeholders remain:** product name, code name, platform detail, userbase, feature list, and several requirements are unresolved in [business-logic-v1.0.md](../business-logic-v1.0.md).
+2. **Critical - placeholders remain:** product name, code name, platform detail, userbase, feature list, and several requirements are unresolved in [business-logic-v1.0.md](../../analysis/business-logic-v1.0.md).
 3. **High - no routes or schema:** API contracts and Supabase table/RLS/migration maps are absent.
 4. **High - no tests or CI:** confidence and release gates cannot be automated.
 5. **High - no deployment evidence:** build artifacts, hosting, tags, and rollback procedures are unknown.

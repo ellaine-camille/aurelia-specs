@@ -6,10 +6,10 @@
 
 ## Lockstep sets
 
-1. **User levels and feature access** - [business-logic-v1.0.md](../business-logic-v1.0.md)
+1. **User levels and feature access** - [business-logic-v1.0.md](../../analysis/business-logic-v1.0.md)
    - Files: future API authorization, web navigation/UI, Android navigation/UI, specs.
    - Miss -> unauthorized or hidden features disagree across clients.
-2. **System requirements and MVP features** - [business-logic-v1.0.md](../business-logic-v1.0.md)
+2. **System requirements and MVP features** - [business-logic-v1.0.md](../../analysis/business-logic-v1.0.md)
    - Files: feature specifications, API routes, web/Android UI, tests.
    - Miss -> accepted requirements are not implemented consistently.
 3. **API contracts** - future API route inventory and client models.

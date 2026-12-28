@@ -6,7 +6,7 @@
 
 ## System model
 
-Aurelia is intended to be a three-client/data-plane ecosystem: the [aurelia-api](../../aurelia-api/) repository will mediate between Supabase and web/Android clients; [aurelia-web](../../aurelia-web/) will provide regulatory-compliance front-end behavior; [aurelia-android](../../aurelia-android/) will provide Android behavior; and [aurelia-specs](../) owns product specifications. This is the only verified ecosystem model. No routes, entry points, Supabase tables, or runtime configuration exist in the tracked initial commits.
+Aurelia is intended to be a three-client/data-plane ecosystem: the [aurelia-api](../../../aurelia-api/) repository will mediate between Supabase and web/Android clients; [aurelia-web](../../../aurelia-web/) will provide regulatory-compliance front-end behavior; [aurelia-android](../../../aurelia-android/) will provide Android behavior; and [aurelia-specs](../../) owns product specifications. This is the only verified ecosystem model. No routes, entry points, Supabase tables, or runtime configuration exist in the tracked initial commits.
 
 ## Components
 
@@ -26,7 +26,7 @@ The intended flow is Android/Web -> Aurelia API -> Supabase -> Aurelia API -> An
 1. Keep product and technical specifications in `aurelia-specs`, not as duplicated comments or private notes.
 2. Keep application code in its matching repository.
 3. Do not invent a shared API contract until web and Android consumers and API routes are defined.
-4. Apply Data Privacy Act, retention, consent, location protection, and aggregation requirements from [business-logic-v1.0.md](../business-logic-v1.0.md).
+4. Apply Data Privacy Act, retention, consent, location protection, and aggregation requirements from [business-logic-v1.0.md](../../analysis/business-logic-v1.0.md).
 
 ## Decision records
 

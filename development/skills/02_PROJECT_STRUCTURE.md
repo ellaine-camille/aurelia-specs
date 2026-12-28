@@ -23,7 +23,7 @@ aurelia-ecosystem/
 | Web routes, components, web tests | `aurelia-web/` |
 | Android screens, services, tests | `aurelia-android/` |
 | Requirements, design, schemas, contracts | `aurelia-specs/` |
-| Durable engineering knowledge | `aurelia-specs/skills/NN_TOPIC.md` |
+| Durable engineering knowledge | `aurelia-specs/development/skills/NN_TOPIC.md` |
 
 ## Naming
 

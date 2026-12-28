@@ -8,7 +8,7 @@
 
 1. Clone or open the four repositories.
 2. Read the target repository `AGENTS.md` and `README.md`.
-3. For spec changes, read [business-logic-v1.0.md](../business-logic-v1.0.md), [git-guidelines.md](../git-guidelines.md), and relevant skills.
+3. For spec changes, read [business-logic-v1.0.md](../../analysis/business-logic-v1.0.md), [git-guidelines.md](../git-guidelines.md), and relevant skills.
 4. Check status and branch before editing.
 5. Stop and record missing setup data rather than inventing commands.
 

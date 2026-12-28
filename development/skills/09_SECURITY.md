@@ -2,7 +2,7 @@
 
 **Purpose:** identify Aurelia's privacy and security obligations.
 
-**Confidence note:** privacy requirements are verified in [business-logic-v1.0.md](../business-logic-v1.0.md); threat implementation details are unverified.
+**Confidence note:** privacy requirements are verified in [business-logic-v1.0.md](../../analysis/business-logic-v1.0.md); threat implementation details are unverified.
 
 ## Threat model
 

@@ -14,7 +14,7 @@
    - Story: user levels and MVP features are placeholders that span every component.
 3. **Protect personal and location data at system boundaries.**
    - Reasoning: UI-only filtering or logs can expose data even if the visible client looks safe.
-   - Evidence: [09_SECURITY](./09_SECURITY.md) and [business-logic-v1.0.md](../business-logic-v1.0.md).
+   - Evidence: [09_SECURITY](./09_SECURITY.md) and [business-logic-v1.0.md](../../analysis/business-logic-v1.0.md).
    - Story: Data Privacy Act and data-resale constraints are explicit ecosystem requirements.
 4. **Distinguish verified facts from missing evidence.**
    - Reasoning: confident assumptions can create silent architectural decisions.

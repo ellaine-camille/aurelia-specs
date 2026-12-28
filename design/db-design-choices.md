@@ -355,8 +355,8 @@ The repository distinguishes **forward migrations** from **full Supabase snapsho
 
 | Change | Version behavior | Location |
 |---|---|---|
-| Add or alter tables and columns with a developer migration | Increment patch: `v1.0.0 -> v1.0.1 -> v1.0.2` | `db-migrations/` |
-| Export a complete database snapshot from Supabase | Increment minor: `v1.0.0 -> v1.1.0 -> v1.2.0` | `db-schema/vX.Y.Z.sql` |
+| Add or alter tables and columns with a developer migration | Increment patch: `v1.0.0 -> v1.0.1 -> v1.0.2` | `development/db-migrations/` |
+| Export a complete database snapshot from Supabase | Increment minor: `v1.0.0 -> v1.1.0 -> v1.2.0` | `design/db-schema/vX.Y.Z.sql` |
 
 Snapshot filenames must use the exact `vMAJOR.MINOR.PATCH.sql` form. Increment the minor
 component for every full export because an export represents a complete state, not a one-step
